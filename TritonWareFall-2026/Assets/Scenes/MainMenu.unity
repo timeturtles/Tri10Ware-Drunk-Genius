@@ -507,52 +507,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &888272448
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 888272449}
-  - component: {fileID: 888272450}
-  m_Layer: 0
-  m_Name: AudioManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &888272449
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 888272448}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.96908, y: -3.31225, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &888272450
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 888272448}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e2c5c94300fc9452490fc8952ec166e8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  bruh: 0
-  sounds: []
 --- !u!1 &1286526688
 GameObject:
   m_ObjectHideFlags: 0
@@ -1198,6 +1152,122 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2048789580
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2048789582}
+  - component: {fileID: 2048789581}
+  m_Layer: 0
+  m_Name: AudioManager (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2048789581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2048789580}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2c5c94300fc9452490fc8952ec166e8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  bruh: 0
+  sounds:
+  - name: MainMusic
+    clip: {fileID: 8300000, guid: c17368e581464d848876b44865ca036c, type: 3}
+    volume: 20
+    loop: 1
+    source: {fileID: 0}
+  - name: Order_Served
+    clip: {fileID: 8300000, guid: d0a92765194a8f84595443ab927c630d, type: 3}
+    volume: 50
+    loop: 0
+    source: {fileID: 0}
+  - name: PickUp
+    clip: {fileID: 8300000, guid: 710dedefe9da647488d84e4bc3a958c4, type: 3}
+    volume: 20
+    loop: 0
+    source: {fileID: 0}
+  - name: Put
+    clip: {fileID: 8300000, guid: 9101976c2f3b9d547848435681ac4174, type: 3}
+    volume: 20
+    loop: 0
+    source: {fileID: 0}
+  - name: Fail_Order
+    clip: {fileID: 8300000, guid: af00fee014f90ab47807334b28886528, type: 3}
+    volume: 50
+    loop: 0
+    source: {fileID: 0}
+  - name: Order_Success
+    clip: {fileID: 8300000, guid: d0a92765194a8f84595443ab927c630d, type: 3}
+    volume: 50
+    loop: 0
+    source: {fileID: 0}
+  - name: Pass_Out
+    clip: {fileID: 8300000, guid: 41c939f882454f240a419119d9624ea5, type: 3}
+    volume: 50
+    loop: 0
+    source: {fileID: 0}
+  - name: UI_Interact
+    clip: {fileID: 8300000, guid: e72bad5567c0ad64596f8b1b97799aa2, type: 3}
+    volume: 100
+    loop: 0
+    source: {fileID: 0}
+  - name: Chop
+    clip: {fileID: 8300000, guid: bdcfbd3ddda5b624989f8eaea76b84a5, type: 3}
+    volume: 50
+    loop: 0
+    source: {fileID: 0}
+  - name: Cooking
+    clip: {fileID: 8300000, guid: e6aee734a1b2d5c4b9c059e5de437e2b, type: 3}
+    volume: 50
+    loop: 0
+    source: {fileID: 0}
+  - name: Cooked
+    clip: {fileID: 8300000, guid: a2218e331b9e5ab4ba691e3a5bf681be, type: 3}
+    volume: 25
+    loop: 0
+    source: {fileID: 0}
+  - name: Pour
+    clip: {fileID: 8300000, guid: a8e52c520fcdb0e4bb25819e719db8b5, type: 3}
+    volume: 25
+    loop: 0
+    source: {fileID: 0}
+  - name: Drink
+    clip: {fileID: 8300000, guid: eeef8ae2bd96b9c4bb758711778065e8, type: 3}
+    volume: 25
+    loop: 0
+    source: {fileID: 0}
+  - name: Grind
+    clip: {fileID: 8300000, guid: 1e9cf5df4c44f2140ad273885b68f999, type: 3}
+    volume: 25
+    loop: 0
+    source: {fileID: 0}
+--- !u!4 &2048789582
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2048789580}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.42658997, y: 0.21307003, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2100726582
 GameObject:
   m_ObjectHideFlags: 0
@@ -1355,7 +1425,7 @@ SceneRoots:
   - {fileID: 786872926}
   - {fileID: 1349343288}
   - {fileID: 1517344098}
-  - {fileID: 888272449}
+  - {fileID: 2048789582}
   - {fileID: 19415316}
   - {fileID: 534851519}
   - {fileID: 1827642584}
