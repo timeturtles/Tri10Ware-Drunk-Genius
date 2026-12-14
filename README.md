@@ -5,11 +5,12 @@ Another boring day brewing potions at the tavern...good thing you have your trus
 Play it at: [https://biggestche.itch.io/drunk-genius](url)!
 
 Controls:
-WASD/Arrow Keys - Movement
-E - Interact
-Space - Minigame Control/Dash
+- WASD/Arrow Keys - Movement
+- E - Interact
+- Space - Minigame Control/Dash
 
-Credits: Programming - Jimmy, Benson, Joseph, Long
-Art - Joseph, Aaron
-Audio - Ava
+Credits: 
+- Programming - Jimmy, Benson, Joseph, Long
+- Art - Joseph, Aaron
+- Audio - Ava
 
