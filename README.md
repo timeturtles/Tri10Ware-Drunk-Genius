@@ -1,4 +1,4 @@
-# TritonWareFall-2026
+# Tri10Ware - Drunk Genius
 
 Another boring day brewing potions at the tavern...good thing you have your trusty flask! Chop, grind, and mix potions and ingredients together to create some truly delicious concoctions for the tavern patrons. Not only will the tavern folks enjoy some mystical mixtures, but your drunkard self will too! Will you have what it takes to be a Drunk Genius?
 
